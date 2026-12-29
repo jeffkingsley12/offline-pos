@@ -1,0 +1,10 @@
+{
+  "short_name": "POS Pro",
+  "name": "POS Professional Point of Sale",
+  "description": "Professional offline-first point of sale system with cloud sync.",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}
